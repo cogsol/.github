@@ -20,7 +20,7 @@
 
 ## What is CogSol?
 
-CogSol is a platform and FRAMEWORK to **design, deploy, and manage reliable AI agents** for real-world organizations.
+CogSol is a platform and framework to **design, deploy, and manage reliable AI agents** for real-world organizations.
 
 This GitHub organization hosts the **open-source** parts of the CogSol ecosystem: the core framework, examples/templates, and a reference agent built with the framework.
 
